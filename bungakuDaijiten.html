@@ -1,0 +1,31 @@
+<html>
+	<head>
+		<title>明治書院『和歌文学大事典』検索</title>
+		<link rel="shortcut icon" href="redKiwiBird.png">
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
+		<meta name="viewport" content="width=device-width,initial-scale=1.0">
+		<link rel="stylesheet" href="./bungakuDaijiten.css">
+	</head>
+	<body>
+		<h2>明治書院『和歌文学大事典』（1962）検索</h2>
+			<select class="toc-field" id="TOCSel" onchange="tocChange(this.value);"/>
+			</select>
+			<input type="text" id="EntryField" class="entry-field" placeholder="検索語はひらがなで、頁数は数字で入力" autocomplete="off"/>
+			<br/>
+			<input type="button" id="SearchButton" class="buttons" value="見出し語検索（Enter）" onclick="indexSearch();"/>
+			<input type="button" id="clearButton" class="buttons" value="クリア（Escape）" onclick="clearField();"/>
+			<br>
+			<input type="button" id="GSearchButton" class="buttons" value="総合索引検索" onclick="gIndexSearch();"/>
+			<br>
+			<!--a id="HimaLink" href="javascript:iAmBored();">どこでもいいのでページを開く</a-->
+			
+			<div id="Canvas" class="dispArea"></div>
+		<div class="footer">
+			使用するには国立国会図書館デジタルコレクションの<a href="https://www.ndl.go.jp/jp/use/digital_transmission/individuals_index.html">個人向けデジタル化資料送信サービス</a>に登録、ログインしておく必要があります。
+		</div>
+		<script src="./assets/bungakuDaijitenFullIndex.js"></script>
+		<script src="./scripts/regulatorNeo.js"></script>
+		<script src="./scripts/bungakuDaijiten.js"></script>
+	</body>
+</html>
+
